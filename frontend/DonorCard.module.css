@@ -1,0 +1,39 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #c62828;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(198, 40, 40, 0.15);
+}
+
+.bloodBadge {
+  display: inline-block;
+  background: #c62828;
+  color: white;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  margin-bottom: 0.75rem;
+}
+
+.name {
+  margin: 0 0 0.75rem;
+  color: #212121;
+  font-size: 1.1rem;
+}
+
+.details p {
+  margin: 0.35rem 0;
+  color: #616161;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
